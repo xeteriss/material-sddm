@@ -1,0 +1,11 @@
+[Unit]
+Description=Prepare the Material 3 SDDM theme (palette + wallpaper)
+Before=sddm.service
+After=local-fs.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/share/sddm/themes/material-sddm/preseed.sh
+
+[Install]
+WantedBy=sddm.service

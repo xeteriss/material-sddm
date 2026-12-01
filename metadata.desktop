@@ -1,0 +1,8 @@
+[SddmGreeterTheme]
+Name=Material 3
+Description=Material Design 3 login screen with palette taken from the current wallpaper
+Author=xeteris
+Version=1.0
+Type=sddm-theme
+QtVersion=6
+Screenshot=preview.png
