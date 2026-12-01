@@ -31,10 +31,6 @@ You may install an image with:
 ./set-avatar.sh ~/Pictures/avatar.png
 ```
 
-```ini
-avatar=/path/to/avatar.png
-```
-
 ## Wallpaper
 
 To pin a different wallpaper:
